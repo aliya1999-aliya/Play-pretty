@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PlayPretty</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="main.css"/>
+  <link rel="stylesheet" href="cards.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg pp-nav">
+    <div class="container">
+
+      <a class="navbar-brand pp-logo" href="#">PlayPretty</a>
+
+      <!-- mobile toggle -->
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navLinks">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav mx-auto gap-4">
+          <li class="nav-item"><a class="nav-link pp-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link pp-link" href="#games">Games</a></li>
+        </ul>
+        <input type="text" class="pp-search" placeholder="Search games..."/>
+      </div>
+
+    </div>
+  </nav>
+  <!-- END NAVBAR -->
+
+
+  <!-- HERO -->
+  <section class="pp-hero">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- left: text -->
+        <div class="col-md-7">
+          <p class="pp-hero-tag">Today's pick</p>
+          <h1 class="pp-hero-title">Makeup Studio</h1>
+          <p class="pp-hero-desc">
+            Play barbie games,become barbie girl.
+          </p>
+          <button class="pp-btn" onclick="playGame('Makeup Studio')">Play</button>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+  <!-- END HERO -->
+
+
+  <!-- GAMES SECTION -->
+  <section class="pp-section" id="games">
+    <div class="container">
+
+      <h2 class="pp-heading">Games</h2>
+
+      <!-- category filter buttons -->
+      <div class="d-flex flex-wrap gap-2 mb-4" id="categoryBtns">
+        <button class="pp-cat active" data-cat="all">All</button>
+        <button class="pp-cat" data-cat="makeup">Makeup</button>
+        <button class="pp-cat" data-cat="cooking">Cooking</button>
+        <button class="pp-cat" data-cat="dressup">Dress Up</button>
+        <button class="pp-cat" data-cat="cleaning">Cleaning</button>
+      </div>
+
+      <!-- cards grid -->
+      <div class="row g-3" id="gamesGrid">
+
+        <div class="col-sm-6 col-lg-4 game-card-wrap" data-cat="makeup">
+          <div class="pp-card">
+            <div class="pp-card-top poster-makeup"></div>
+            <div class="pp-card-body">
+              <span class="pp-tag">Makeup</span>
+              <h5>Makeup Studio</h5>
+              <p class="pp-card-desc">Mix shades and try out different looks.</p>
+              <button class="pp-btn-sm" onclick="playGame('Makeup Studio')">Play</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 game-card-wrap" data-cat="cooking">
+          <div class="pp-card">
+            <div class="pp-card-top poster-cooking"></div>
+            <div class="pp-card-body">
+              <span class="pp-tag">Cooking</span>
+              <h5>Cooking Rush</h5>
+              <p class="pp-card-desc">Cook and serve before the timer runs out.</p>
+              <button class="pp-btn-sm" onclick="playGame('Cooking Rush')">Play</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 game-card-wrap" data-cat="dressup">
+          <div class="pp-card">
+            <div class="pp-card-top poster-dressup"></div>
+            <div class="pp-card-body">
+              <span class="pp-tag">Dress Up</span>
+              <h5>Dress Up Queen</h5>
+              <p class="pp-card-desc">Style outfits for every occasion.</p>
+              <button class="pp-btn-sm" onclick="playGame('Dress Up Queen')">Play</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 game-card-wrap" data-cat="cleaning">
+          <div class="pp-card">
+            <div class="pp-card-top poster-cleaning"></div>
+            <div class="pp-card-body">
+              <span class="pp-tag">Cleaning</span>
+              <h5>Room Makeover</h5>
+              <p class="pp-card-desc">Clean up and redecorate your space.</p>
+              <button class="pp-btn-sm" onclick="playGame('Room Makeover')">Play</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 game-card-wrap" data-cat="makeup">
+          <div class="pp-card">
+            <div class="pp-card-top poster-nails"></div>
+            <div class="pp-card-body">
+              <span class="pp-tag">Makeup</span>
+              <h5>Nail Art Salon</h5>
+              <p class="pp-card-desc">Paint and design nails your way.</p>
+              <button class="pp-btn-sm" onclick="playGame('Nail Art Salon')">Play</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 game-card-wrap" data-cat="dressup">
+          <div class="pp-card">
+            <div class="pp-card-top poster-car"></div>
+            <div class="pp-card-body">
+              <span class="pp-tag">Dress Up</span>
+              <h5>Car Decor Studio</h5>
+              <p class="pp-card-desc">Customise your car with stickers and colours.</p>
+              <button class="pp-btn-sm" onclick="playGame('Car Decor Studio')">Play</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- end cards grid -->
+
+    </div>
+  </section>
+  <!-- END GAMES -->
+
+
+  <!-- FOOTER -->
+  <footer class="pp-footer">
+    <p>Designed by Aliya</p>
+  </footer>
+  <!-- END FOOTER -->
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Scripts: filter runs first, then app -->
+  <script src="filter.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

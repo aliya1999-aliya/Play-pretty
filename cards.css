@@ -1,0 +1,101 @@
+/* cards.css — game card styles, posters, buttons */
+
+/* base card */
+.pp-card {
+  background: #fff;
+  border: 1px solid #f0d0dc;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* slight lift on hover — nothing too dramatic */
+.pp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(240, 98, 146, 0.12);
+}
+
+/* coloured poster area at top of each card */
+.pp-card-top {
+  height: 130px;
+}
+
+/* each game gets its own pastel colour */
+.poster-makeup   { background: linear-gradient(135deg, #f8bbd0, #f48fb1); }
+.poster-cooking  { background: linear-gradient(135deg, #ffe0b2, #ffcc80); }
+.poster-dressup  { background: linear-gradient(135deg, #e1bee7, #ce93d8); }
+.poster-cleaning { background: linear-gradient(135deg, #c8e6c9, #a5d6a7); }
+.poster-nails    { background: linear-gradient(135deg, #fce4ec, #ef9a9a); }
+.poster-car      { background: linear-gradient(135deg, #bbdefb, #90caf9); }
+
+/* card text area */
+.pp-card-body {
+  padding: 13px 15px 16px;
+}
+
+.pp-card-body h5 {
+  font-size: 0.93rem;
+  font-weight: 800;
+  margin: 7px 0 5px;
+  color: #3d2c3e;
+}
+
+/* short one-line description under the title */
+.pp-card-desc {
+  font-size: 0.78rem;
+  color: #9e7e9e;
+  margin-bottom: 11px;
+  line-height: 1.45;
+}
+
+/* small category label */
+.pp-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: #fce4ec;
+  color: #e91e8c;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+/* hero play button */
+.pp-btn {
+  background-color: #e91e8c;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 24px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 3px 10px rgba(233, 30, 140, 0.2);
+}
+.pp-btn:hover {
+  background-color: #c2185b;
+  box-shadow: 0 4px 14px rgba(233, 30, 140, 0.3);
+}
+
+/* card play button */
+.pp-btn-sm {
+  background-color: #fce4ec;
+  color: #880e4f;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 16px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.pp-btn-sm:hover {
+  background-color: #f48fb1;
+  color: #fff;
+}
+
+/* hides cards that don't match the selected filter */
+.game-card-wrap.hidden {
+  display: none;
+}

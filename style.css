@@ -1,0 +1,219 @@
+/* style.css – PlayPretty */
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #fff9fb;
+  color: #3d2c3e;
+  margin: 0;
+}
+
+/* NAVBAR */
+.pp-nav {
+  background-color: #fff0f5;
+  border-bottom: 1px solid #f8bbd0;
+  padding: 12px 0;
+}
+
+.pp-logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #c2185b;
+  text-decoration: none;
+  letter-spacing: -0.3px;
+}
+
+.pp-link {
+  color: #7b5e7b;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.pp-link:hover {
+  background: #fce4ec;
+  color: #e91e8c;
+}
+
+.pp-search {
+  border: 1.5px solid #f8bbd0;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.85rem;
+  outline: none;
+  background: #fff;
+  color: #3d2c3e;
+  width: 200px;
+}
+.pp-search:focus {
+  border-color: #f06292;
+}
+
+/* HERO */
+.pp-hero {
+  padding: 58px 0 48px;
+  background-color: #fff4f8;
+  border-bottom: 1px solid #f8bbd0;
+}
+
+.pp-hero-tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #e57373;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.pp-hero-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #3d2c3e;
+  margin-bottom: 12px;
+  line-height: 1.15;
+}
+
+.pp-hero-desc {
+  color: #7b5e7b;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 420px;
+  margin-bottom: 24px;
+}
+
+.pp-hero-box {
+  width: 210px;
+  height: 210px;
+  background: linear-gradient(140deg, #f8bbd0, #ce93d8);
+  border-radius: 22px;
+  margin: 0 auto;
+  box-shadow: 0 6px 18px rgba(206, 147, 216, 0.25);
+}
+
+/* BUTTONS */
+.pp-btn {
+  background-color: #e91e8c;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 24px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.pp-btn:hover {
+  background-color: #c2185b;
+}
+
+.pp-btn-sm {
+  background-color: #fce4ec;
+  color: #880e4f;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 16px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.pp-btn-sm:hover {
+  background-color: #f48fb1;
+  color: #fff;
+}
+
+/* SECTIONS */
+.pp-section {
+  padding: 50px 0;
+}
+
+.pp-heading {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #3d2c3e;
+  margin-bottom: 20px;
+}
+
+/* CATEGORY BUTTONS */
+.pp-cat {
+  background: #fff;
+  border: 1.5px solid #f8bbd0;
+  border-radius: 20px;
+  padding: 7px 18px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #7b5e7b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.pp-cat:hover,
+.pp-cat.active {
+  background: #f06292;
+  border-color: #f06292;
+  color: #fff;
+}
+
+/* GAME CARDS */
+.pp-card {
+  background: #fff;
+  border: 1px solid #f0d0dc;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.pp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(240, 98, 146, 0.12);
+}
+
+.pp-card-top {
+  height: 130px;
+}
+
+/* individual poster colours — each one slightly different */
+.poster-makeup  { background: linear-gradient(135deg, #f8bbd0, #f48fb1); }
+.poster-cooking { background: linear-gradient(135deg, #ffe0b2, #ffcc80); }
+.poster-dressup { background: linear-gradient(135deg, #e1bee7, #ce93d8); }
+.poster-cleaning{ background: linear-gradient(135deg, #c8e6c9, #a5d6a7); }
+.poster-nails   { background: linear-gradient(135deg, #fce4ec, #ef9a9a); }
+.poster-car     { background: linear-gradient(135deg, #bbdefb, #90caf9); }
+
+.pp-card-body {
+  padding: 13px 15px 16px;
+}
+.pp-card-body h5 {
+  font-size: 0.93rem;
+  font-weight: 800;
+  margin: 7px 0 11px;
+  color: #3d2c3e;
+}
+
+.pp-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: #fce4ec;
+  color: #e91e8c;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+
+
+/* FOOTER */
+.pp-footer {
+  text-align: center;
+  padding: 20px;
+  background: #fff4f8;
+  border-top: 1px solid #f8bbd0;
+  font-size: 0.82rem;
+  color: #b39daf;
+}
+
+/* FILTER HIDDEN */
+.game-card-wrap.hidden {
+  display: none;
+}

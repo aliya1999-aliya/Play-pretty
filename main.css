@@ -1,0 +1,131 @@
+/* main.css — base styles, navbar, hero, layout */
+
+/* body */
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #fff9fb;
+  color: #3d2c3e;
+  margin: 0;
+}
+
+/* NAVBAR */
+.pp-nav {
+  background-color: #fff0f5;
+  border-bottom: 1px solid #f8bbd0;
+  padding: 12px 0;
+}
+
+.pp-logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #c2185b;
+  text-decoration: none;
+  letter-spacing: -0.3px;
+}
+
+.pp-link {
+  color: #7b5e7b;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.pp-link:hover {
+  background: #fce4ec;
+  color: #e91e8c;
+}
+
+.pp-search {
+  border: 1.5px solid #f8bbd0;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.85rem;
+  outline: none;
+  background: #fff;
+  color: #3d2c3e;
+  width: 200px;
+}
+.pp-search:focus {
+  border-color: #f06292;
+}
+
+/* HERO */
+.pp-hero {
+  padding: 58px 0 48px;
+  background-color: #fff4f8;
+  border-bottom: 1px solid #f8bbd0;
+}
+
+.pp-hero-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #e57373;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.pp-hero-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #3d2c3e;
+  margin-bottom: 12px;
+  line-height: 1.15;
+}
+
+.pp-hero-desc {
+  color: #7b5e7b;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 420px;
+  margin-bottom: 24px;
+}
+
+
+
+/* SECTION SPACING */
+.pp-section {
+  padding: 50px 0;
+}
+
+.pp-heading {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #3d2c3e;
+  margin-bottom: 20px;
+}
+
+/* CATEGORY FILTER BUTTONS */
+/* gap is handled by Bootstrap gap-2, padding varies slightly per button */
+.pp-cat {
+  background: #fff;
+  border: 1.5px solid #f8bbd0;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #7b5e7b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.pp-cat:nth-child(2) { padding: 6px 18px; }
+.pp-cat:nth-child(4) { padding: 6px 14px; }
+.pp-cat:hover,
+.pp-cat.active {
+  background: #f06292;
+  border-color: #f06292;
+  color: #fff;
+}
+
+/* FOOTER */
+.pp-footer {
+  text-align: center;
+  padding: 20px;
+  background: #fff4f8;
+  border-top: 1px solid #f8bbd0;
+  font-size: 0.82rem;
+  color: #b39daf;
+}
